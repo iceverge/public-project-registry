@@ -1,0 +1,13 @@
+{
+  "name": "gov-project-registry-local",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace apps/web run dev",
+    "dev:chain": "npm --workspace apps/chain run node",
+    "deploy:chain": "npm --workspace apps/chain run deploy:local",
+    "build:web": "npm --workspace apps/web run build"
+  }
+}
